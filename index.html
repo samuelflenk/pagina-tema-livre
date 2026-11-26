@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Como Zerar o Minecraft — Do Zero ao Ender Dragon</title>
+    <meta name="description" content="Guia completo passo a passo de como zerar o Minecraft, desde coletar madeira até derrotar o Dragão do End, com planejador interativo de recursos.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="cabecalho">
+        <div class="container">
+            <span class="etiqueta-tema">Guia Completo - Minecraft</span>
+            <h1>Da Primeira Madeira ao Ender Dragon</h1>
+            <p class="subtitulo">
+                O roteiro completo das 6 etapas principais para zerar o modo Sobrevivência e uma calculadora para preparar seus recursos antes de entrar no The End.
+            </p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="card" aria-labelledby="titulo-roteiro">
+            <h2 id="titulo-roteiro">A Jornada Completa para Zerar o Jogo</h2>
+            <p>
+                No modo Sobrevivência, zerar o Minecraft significa avançar pelas três dimensões até derrotar o <strong>Dragão do End</strong> e liberar os créditos finais. Siga a ordem abaixo para não ficar sem equipamentos nas fases críticas:
+            </p>
+
+            <img src="img/ender-dragon.png" alt="Batalha contra o Ender Dragon no The End" class="imagem-tema">
+
+            <ol class="lista-etapas">
+                <li class="etapa-item">
+                    <h3>Primeiros Minutos: Madeira e Pedra</h3>
+                    <p>Colete troncos de árvore, faça uma bancada de trabalho e crie ferramentas de madeira. Em seguida, minere pedra para evoluir para picareta, espada e fornalha, garantindo comida e abrigo antes da primeira noite.</p>
+                </li>
+
+                <li class="etapa-item">
+                    <h3>Mineração: Ferro, Diamantes e Obsidiana</h3>
+                    <p>Explore cavernas para encontrar ferro e fazer uma armadura completa, criar ferramentas, pederneira e balde. Desça até camadas profundas para encontrar diamantes mais facilmente, fazer uma picareta de diamante e coletar pelo menos 10 blocos de obsidiana.</p>
+                </li>
+
+                <li class="etapa-item">
+                    <h3>Entrada no Nether e a Fortaleza</h3>
+                    <p>Monte e acenda o portal de obsidiana com uma pederneira. No Nether, localize uma <strong>Fortaleza do Nether</strong> para derrotar <em>Blazes</em> e reunir <strong>Varas de Blaze</strong> (essenciais para fabricar Pó de Blaze).</p>
+                </li>
+
+                <li class="etapa-item">
+                    <h3>Pérolas do End e Olhos de Ender</h3>
+                    <p>Consiga <strong>Pérolas do End</strong> derrotando Endermen ou trocando barras de ouro com Piglins. Combine cada Pérola com Pó de Blaze na bancada para criar os <strong>Olhos de Ender</strong>.</p>
+                </li>
+
+                <li class="etapa-item">
+                    <h3>Localizando a Fortaleza (Stronghold)</h3>
+                    <p>De volta ao mundo normal, lance Olhos de Ender no ar e siga a direção para onde flutuam até que desçam para o subsolo. Cave até encontrar a <strong>Stronghold</strong> e complete os 12 encaixes da moldura do Portal do End.</p>
+                </li>
+
+                <li class="etapa-item">
+                    <h3>A Batalha Final no The End</h3>
+                    <p>Entre no portal com arco, flechas, blocos e balde de água. Primeiro destrua todos os <strong>Cristais do End</strong> no topo das torres de obsidiana para impedir que o dragão se cure; depois ataque o Ender Dragon até zerar sua vida.</p>
+                </li>
+            </ol>
+        </section>
+
+        <section class="card" aria-labelledby="titulo-planejador">
+            <h2 id="titulo-planejador">Planejador de Recursos para o Portal e Batalha</h2>
+            <p>
+                Informe o que você já coletou na sua partida para descobrir quantos itens ainda faltam para abrir o Portal do End e enfrentar o dragão com segurança.
+            </p>
+
+            <form id="form-zerar" novalidate>
+                <div class="campo-grupo">
+                    <label for="nome-jogador">Nome do Jogador ou Mundo:</label>
+                    <input type="text" id="nome-jogador" name="nomeJogador" placeholder="Ex: Steve ou Mundo Sobrevivência 1" required>
+                </div>
+
+                <div class="grade-campos">
+                    <div class="campo-grupo">
+                        <label for="varas-blaze">Varas de Blaze coletadas (0 a 64):</label>
+                        <input type="number" id="varas-blaze" name="varasBlaze" placeholder="Ex: 6" min="0" max="64" step="1" required>
+                    </div>
+
+                    <div class="campo-grupo">
+                        <label for="perolas-end">Pérolas do End coletadas (0 a 64):</label>
+                        <input type="number" id="perolas-end" name="perolasEnd" placeholder="Ex: 12" min="0" max="64" step="1" required>
+                    </div>
+
+                    <div class="campo-grupo">
+                        <label for="encaixes-prontos">Olhos já encaixados no portal (0 a 11):</label>
+                        <input type="number" id="encaixes-prontos" name="encaixesProntos" value="0" min="0" max="11" step="1" required>
+                    </div>
+                </div>
+
+                <div class="campo-grupo">
+                    <label for="dificuldade">Dificuldade da Partida:</label>
+                    <select id="dificuldade" name="dificuldade">
+                        <option value="facil">Fácil (Menos dano do dragão)</option>
+                        <option value="normal" selected>Normal (Padrão de sobrevivência)</option>
+                        <option value="dificil">Difícil (Dano alto e efeito de veneno intenso)</option>
+                    </select>
+                </div>
+
+                <div class="campo-checkbox">
+                    <input type="checkbox" id="margem-seguranca" name="margemSeguranca" checked>
+                    <label for="margem-seguranca">Incluir 3 Olhos de Ender extras de reserva (caso algum quebre ao lançar no ar)</label>
+                </div>
+
+                <div class="botoes-acao">
+                    <button type="submit" class="btn-primario">Calcular Preparação</button>
+                    <button type="reset" id="btn-limpar" class="btn-secundario">Limpar Campos</button>
+                </div>
+            </form>
+
+            <div id="caixa-feedback" class="feedback oculto" role="alert" aria-live="polite"></div>
+        </section>
+    </main>
+
+    <footer class="rodape">
+        <div class="container">
+            <p>Desenvolvido por <strong>Samuel Felipe Lenkulkul</strong> • Projeto Web Front-End • 2026</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
