@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Da Primeira Madeira ao Ender Dragon — Guia Minecraft
 
 Página web única (Single Page) responsiva desenvolvida com HTML5, CSS3 e JavaScript puro que apresenta o roteiro completo para zerar o modo Sobrevivência do Minecraft e oferece um planejador interativo de recursos para o Portal do End e a batalha final.
@@ -22,3 +23,6 @@ Página web única (Single Page) responsiva desenvolvida com HTML5, CSS3 e JavaS
 - **Regras de fabricação e mecânicas do jogo:** Baseadas na documentação comunitária da [Minecraft Wiki](https://minecraft.wiki/w/Eye_of_Ender) (rendimento de 2 Pós de Blaze por Vara de Blaze e 12 molduras do Portal do End).
 - **Identidade visual e cores:** Criadas exclusivamente com CSS puro de autoria própria, utilizando uma paleta inspirada nos blocos de grama do Overworld, chamas do Nether e obsidiana do The End.
 - **Tipografia:** Fontes nativas do sistema operacional (`system-ui`, `-apple-system`, `Segoe UI`, `Roboto`).
+=======
+# pagina-tema-livre
+>>>>>>> 8e65cf4ee9a7014929609c67eebd2912d04449bf
